@@ -1,0 +1,33 @@
+# ---- Python ----
+__pycache__/
+*.pyc
+*.pyo
+
+# ---- Jupyter ----
+.ipynb_checkpoints/
+
+# ---- Data (CRITICAL) ----
+data/
+*.wav
+*.flac
+*.mp3
+*.zip
+*.tar
+*.tar.gz
+
+# ---- Models ----
+models/*.pt
+models/*.pth
+models/*.ckpt
+models/*.h5
+
+# ---- Experiments / logs ----
+experiments/
+*.log
+
+# ---- OS / Editor junk ----
+.qodo/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
